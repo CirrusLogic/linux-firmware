@@ -16,3 +16,4 @@ The versions of the firmware files in this directory are listed below:
 | amd_sev_fam19h_model1xh.sbin|1.58.02 [hex 1.3A.02]|EPYC 9xx4 (Genoa)|
 | amd_sev_fam19h_modelaxh.sbin|1.58.03 [hex 1.3A.01]|EPYC 9xx4 (Bergamo/Siena)|
 | amd_sev_fam1ah_model0xh.sbin|1.58.06 [hex 1.3A.06]|EPYC 9xx5 (Turin)|
+| amd_sev_fam1ah_model1xh.sbin|1.58.06 [hex 1.3A.06]|EPYC 9xx5 (Turin Dense)|
