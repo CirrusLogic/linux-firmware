@@ -11761,6 +11761,8 @@ Version: 5.8.200.7720_1029
 File: HP/ish/ish_ptl_12128606_581.7779.0.bin
 Link: intel/ish/ish_ptl_12128606_93ec38f0.bin -> ../../HP/ish/ish_ptl_12128606_581.7779.0.bin
 Info: product_name - "HP ZBook 8 G2i 14 inch Mobile Workstation PC"
+Link: intel/ish/ish_ptl_12128606_9087c2ca.bin -> ../../HP/ish/ish_ptl_12128606_581.7779.0.bin
+Info: product_name - "HP ZBook 8 G2i 16 inch Mobile Workstation PC"
 Version: 5.8.1.7779
 
 License: Redistributable. See LICENCE.HP for details
