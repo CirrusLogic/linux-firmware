@@ -11958,3 +11958,17 @@ File: aic/aic8800d80n/fmacfw_patch_tbl_8800d80n_u02c.bin
 
 Licence: Redistributable. See LICENSE.aic for details.
 SPDX-License-Identifier: LicenseRef-LICENSE.aic
+
+--------------------------------------------------------------------------
+
+Driver: qcusb4 - Qualcomm USB4 Router firmware
+
+File: qcom/glymur/usb4.bin
+Version: 2.2.80
+File: qcom/glymur/usb4_v2.bin
+Version: 3.2.80
+
+Licence: Redistributable. See LICENSE.qcom-2 and NOTICE.qcom-usb4 for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-2
+
+--------------------------------------------------------------------------
