@@ -11684,8 +11684,8 @@ Version: arch13.8
 File: arm/mali/arch14.8/mali_csffw.bin
 Version: arch14.8
 
-License: Redistributable. See LICENCE.mali_csffw for details
-SPDX-License-Identifier: LicenseRef-LICENCE.mali_csffw
+License: Redistributable. See LICENCE.mali_csffw_vpu for details
+SPDX-License-Identifier: LicenseRef-LICENCE.mali_csffw_vpu
 
 --------------------------------------------------------------------------
 Driver: isp - Image Signal Processor (ISP) device
@@ -11972,5 +11972,15 @@ Version: 2.2.71
 
 Licence: Redistributable. See LICENSE.qcom-2 and NOTICE.qcom-usb4 for details
 SPDX-License-Identifier: LicenseRef-LICENSE.qcom-2
+
+--------------------------------------------------------------------------
+
+Driver: mali-vpu - Arm Mali video codec accelerator
+
+File: arm/mali-vpu/V76/h264dec.fwb
+Version: 1.0.0
+
+License: Redistributable. See LICENCE.mali_csffw_vpu for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.mali_csffw_vpu
 
 --------------------------------------------------------------------------
