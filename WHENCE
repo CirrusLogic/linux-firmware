@@ -11968,7 +11968,7 @@ Version: 2.2.80
 File: qcom/glymur/usb4_v2.bin
 Version: 3.2.80
 File: qcom/x1e80100/usb4.bin
-Version: 2.2.80
+Version: 2.2.71
 
 Licence: Redistributable. See LICENSE.qcom-2 and NOTICE.qcom-usb4 for details
 SPDX-License-Identifier: LicenseRef-LICENSE.qcom-2
