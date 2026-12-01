@@ -6860,7 +6860,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7925 - MediaTek MT7925 bluetooth chipset
 
 File: mediatek/mt7925/BT_RAM_CODE_MT7925_1_1_hdr.bin
-Version: 20261016233221
+Version: 20261126113256
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
