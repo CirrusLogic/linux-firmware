@@ -8,8 +8,9 @@ Get the version of Qualcomm firmware images.
 The version is taken from the QC_IMAGE_VERSION_STRING= marker embedded in the
 image, from the header of Adreno SQE and AQE microcode (*_sqe.fw, *_aqe.fw) and
 ZAP shaders (*_zap.mbn), from Adreno GMU and RGMU firmware (*_gmu.bin,
-gmu_*.bin, *_rgmu.bin) or from the Bluetooth firmware in qca/. xz and zstd
-compressed files (as installed by copy-firmware.sh) are decompressed first.
+gmu_*.bin, *_rgmu.bin), from the header of USB4 router firmware (usb4*.bin) or
+from the Bluetooth firmware in qca/. xz and zstd compressed files (as installed
+by copy-firmware.sh) are decompressed first.
 """
 
 import argparse
@@ -43,6 +44,11 @@ SQE_NAME_RE = re.compile(r"_[as]qe\.fw")
 ZAP_NAME_RE = re.compile(r"_zap\.mbn")
 RGMU_NAME_RE = re.compile(r"_rgmu\.bin")
 GMU_NAME_RE = re.compile(r"(^|[/_])gmu(_\w+)?\.bin")
+USB4_NAME_RE = re.compile(r"(^|/)usb4(_\w+)?\.bin")
+
+# The USB4 router firmware header: the version follows the initial stack
+# pointer and the reset vector, as <minor fw>.<major fw>.<major hw>.0 bytes
+USB4_HEADER = struct.Struct("<3I4B")
 
 # Address of GMU_CORE_FW_VERSION in the GMU memory of the older GPUs, which
 # keep the version in the lowest 12 bits, like the microcode does
@@ -184,6 +190,22 @@ def get_qca_versions(data):
     return versions
 
 
+def get_usb4_versions(data):
+    """Return the version of Qualcomm USB4 router firmware.
+
+    The version is <major hw revision>.<major fw revision>.<minor fw revision>,
+    with the minor revision written as two hex digits, e.g. 2.2.80 for 0x80.
+    """
+    if len(data) < USB4_HEADER.size:
+        return []
+
+    zero, _, _, minor, major, hw, pad = USB4_HEADER.unpack_from(data)
+    if zero != 0 or pad != 0:
+        return []
+
+    return [f"{hw:X}.{major:X}.{minor:02X}"]
+
+
 def get_versions(data, name=""):
     """Return the unique version strings in the image, in order of appearance.
 
@@ -203,6 +225,9 @@ def get_versions(data, name=""):
 
     if GMU_NAME_RE.search(name):
         return get_gmu_versions(data)
+
+    if USB4_NAME_RE.search(name):
+        return get_usb4_versions(data)
 
     versions = []
     for m in VERSION_RE.finditer(data):
