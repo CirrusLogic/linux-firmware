@@ -7634,14 +7634,14 @@ RawFile: qcom/glymur/soccpr.jsn
 # qcom/hawi
 File: qcom/hawi/adsp.mbn
 File: qcom/hawi/adsp_dtb.mbn
-Version: LPAIDSP.HT.1.6-00701.4-HAWI-3
+Version: LPAIDSP.HT.1.6-00962.8-HAWI-1
 RawFile: qcom/hawi/adspr.jsn
 RawFile: qcom/hawi/adsps.jsn
 RawFile: qcom/hawi/adspua.jsn
 RawFile: qcom/hawi/adspuo.jsn
 File: qcom/hawi/cdsp.mbn
 File: qcom/hawi/cdsp_dtb.mbn
-Version: CDSP.HT.3.6-00501.6-HAWI-1
+Version: CDSP.HT.3.6-00670.2-HAWI-1
 RawFile: qcom/hawi/cdspr.jsn
 
 # qcom/kaanapali
