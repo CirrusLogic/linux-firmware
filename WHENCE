@@ -3028,6 +3028,24 @@ File: amdnpu/17f0_10/npu.sbin.1.1.2.64
 Link: amdnpu/17f0_10/npu_7.sbin -> npu.sbin.1.1.2.64
 File: amdnpu/17f0_11/npu.sbin.1.1.2.65
 Link: amdnpu/17f0_11/npu_7.sbin -> npu.sbin.1.1.2.65
+File: amdnpu/17f1_13/npu.rsa.sbin.2.24.2.238
+Link: amdnpu/17f1_13/npu.sbin -> npu.rsa.sbin.2.24.2.238
+File: amdnpu/17f1_13/npu.mbin.2.24.2.238
+Link: amdnpu/17f1_13/npu_l.sbin -> npu.mbin.2.24.2.238
+File: amdnpu/17f1_13/npu.sbin.2.24.2.238
+Link: amdnpu/17f1_13/npu_p.sbin -> npu.sbin.2.24.2.238
+File: amdnpu/17f1_13/cert.rsa.sbin.1.12.1.53
+Link: amdnpu/17f1_13/cert.sbin -> cert.rsa.sbin.1.12.1.53
+File: amdnpu/17f1_13/cert.lms.sbin.1.12.1.53
+Link: amdnpu/17f1_13/cert_l.sbin -> cert.lms.sbin.1.12.1.53
+File: amdnpu/17f1_13/cert.sbin.1.12.1.53
+Link: amdnpu/17f1_13/cert_p.sbin -> cert.sbin.1.12.1.53
+Link: amdnpu/17f1_15/npu.sbin -> ../17f1_13/npu.rsa.sbin.2.24.2.238
+Link: amdnpu/17f1_15/npu_l.sbin -> ../17f1_13/npu.mbin.2.24.2.238
+Link: amdnpu/17f1_15/npu_p.sbin -> ../17f1_13/npu.sbin.2.24.2.238
+Link: amdnpu/17f1_15/cert.sbin -> ../17f1_13/cert.rsa.sbin.1.12.1.53
+Link: amdnpu/17f1_15/cert_l.sbin -> ../17f1_13/cert.lms.sbin.1.12.1.53
+Link: amdnpu/17f1_15/cert_p.sbin -> ../17f1_13/cert.sbin.1.12.1.53
 
 Licence: Redistributable. See LICENSE.amdnpu for details.
 SPDX-License-Identifier: LicenseRef-LICENSE.amdnpu
