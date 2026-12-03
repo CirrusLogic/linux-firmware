@@ -11769,6 +11769,11 @@ Link: intel/ish/ish_lnlm_53c4ffad_ebb27e41.bin -> ../../LENOVO/ish/ish_lnlm_leno
 Info: product_family - "ThinkPad X1 Carbon Gen 13"
 Version: 5.8.4.7720
 
+File: LENOVO/ish/ish_ptl_t14s-2-in-1_gen2_5.8.1.7782.bin
+Link: intel/ish/ish_ptl_53c4ffad_dedf6f76.bin -> ../../LENOVO/ish/ish_ptl_t14s-2-in-1_gen2_5.8.1.7782.bin
+Info: product_family - "ThinkPad T14s 2-in-1 Gen 2"
+Version: 5.8.1.7782
+
 License: Redistributable. See LICENCE.lenovo for details
 SPDX-License-Identifier: LicenseRef-LICENCE.lenovo
 
