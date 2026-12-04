@@ -6856,7 +6856,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7922 - MediaTek MT7922 bluetooth chipset
 
 File: mediatek/BT_RAM_CODE_MT7922_1_1_hdr.bin
-Version: 20261027203403
+Version: 20261202143719
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
